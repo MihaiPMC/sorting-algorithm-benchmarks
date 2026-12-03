@@ -1,5 +1,6 @@
 import glob
 import os
+import sys
 import pandas as pd
 import matplotlib.pyplot as plt
 
@@ -60,7 +61,8 @@ def plot_csv(csv_file):
         print(f"Skipping {csv_file}: unknown format")
 
 def main():
-    csv_files = glob.glob("*.csv")
+    input_dir = sys.argv[1] if len(sys.argv) > 1 else "."
+    csv_files = glob.glob(os.path.join(input_dir, "*.csv"))
     for csv_file in csv_files:
         plot_csv(csv_file)
 
