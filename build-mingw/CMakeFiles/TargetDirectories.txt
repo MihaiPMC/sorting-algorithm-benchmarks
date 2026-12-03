@@ -1,3 +1,0 @@
-C:/Users/Teodor/Documents/c++ vsc/analizaSortari/build-mingw/CMakeFiles/analizaSortari.dir
-C:/Users/Teodor/Documents/c++ vsc/analizaSortari/build-mingw/CMakeFiles/edit_cache.dir
-C:/Users/Teodor/Documents/c++ vsc/analizaSortari/build-mingw/CMakeFiles/rebuild_cache.dir

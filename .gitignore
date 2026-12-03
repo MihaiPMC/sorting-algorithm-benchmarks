@@ -1,0 +1,13 @@
+/.idea/
+/.vscode/
+/build/
+/build-mingw/
+/cmake-build-*/
+/bin/
+/analizaSortari
+*.o
+__pycache__/
+/test_case_*_results.csv
+/test_case_*_results.png
+/all_test_results.csv
+/all_test_results.png
